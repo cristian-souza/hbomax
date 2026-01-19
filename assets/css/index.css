@@ -195,7 +195,7 @@ main {
 }
 
 .contents-card:nth-child(1):hover {
-    background-image: url("../images/hbo-hover-0.webp");
+    background-image: url("../images/hbo-hover_0.webp");
 }
 
 .contents-card:nth-child(2):hover {

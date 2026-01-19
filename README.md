@@ -10,7 +10,7 @@
   O clone do site HBO Max serve como desafio para os alunos da plataforma testarem seus conhecimentos e colocarem em prática os recursos de HTML e CSS abordados nos cursos.
 </p>
 
-<a href="https://micheleambrosio.github.io/hbomax/">
+<a href="https://cristian-souza.github.io/hbomax/">
   <img src="assets/images/readme-images/cover-2.png">
 </a>
 
@@ -20,7 +20,7 @@
 - [📦 Temas abordados](#topics)
 - [🏆 Desafio](#challenges)
 - [🌈 Demonstração](#demo)
-- [💻 Autora](#author)
+- [💻 Autor](#author)
 
 <h2 id="features">✨ Features</h2>
 
@@ -52,7 +52,7 @@ Recursos CSS presentes no projeto:
 
 <h2 id="challenges">🏆 Desafio</h2>
 
-Como parte do desafio final da Trilha de CSS, o desenvolvedor deve reproduzir [esse projeto](https://micheleambrosio.github.io/hbomax/), sem realizar uma consulta do código final do site, presente na branch `master` deste repositório.
+Como parte do desafio final da Trilha de CSS, o desenvolvedor deve reproduzir [esse projeto](https://github.com/micheleambrosio), sem realizar uma consulta do código final do site, presente na branch `master` deste repositório.
 
 Para auxiliar na reprodução, utilize a branch `template-desafio`. Faça um fork do projeto em sua conta do GitHub.
 
@@ -113,7 +113,7 @@ Para implementar a barra de rolagem personalizada, como no exemplo, adicione na 
   }
 ```
 
-O resultado final do projeto deve contemplar todas as [features](#features) presentes no <a href="https://micheleambrosio.github.io/hbomax/">resultado final</a>.
+O resultado final do projeto deve contemplar todas as [features](#features) presentes no <a href="https://cristian-souza.github.io/hbomax/">resultado final</a>.
 
 As fontes utilizadas no projeto foram:
 
@@ -128,19 +128,19 @@ As fontes utilizadas no projeto foram:
 *Para melhor orientação, assista ao vídeo de instruções do desafio, que está disponibilizado no Módulo 3 da Trilha de CSS.*
 
 
-<h2 id="demo">🌈 Demonstração</h2>
+<h2 id="demo">Demonstração</h2>
 
-Você pode acessar ao resultado final do projeto [clicando aqui](https://micheleambrosio.github.io/hbomax/).
+Você pode acessar ao resultado final do projeto [clicando aqui](https://cristian-souza.github.io/hbomax/).
 
 
-<h2 id="author">💻 Autora</h2>
+<h2 id="author">💻 Autor</h2>
 <p>
-    <img align=left margin=10 width=80 src="https://avatars.githubusercontent.com/u/55519539?v=4"/>
+    <img align=left margin=10 width=80 src="https://avatars.githubusercontent.com/u/52631247?v=4"/>
     <p>&nbsp&nbsp&nbspMichele Queiroz Ambrosio<br>
-    &nbsp&nbsp&nbsp<a href="http://instagram.com/programi_">Instagram</a>&nbsp;|&nbsp;<a href="https://github.com/micheleambrosio">GitHub</a>&nbsp;|&nbsp;<a href="https://www.linkedin.com/in/michele-ambrosio-a4899661/">LinkedIn</a>&nbsp;|&nbsp;<a href="https://www.twitch.tv/michele_ambrosio">Twitch</a></p>
+    &nbsp&nbsp&nbsp<a href="https://www.instagram.com/cristianmsouza/?__pwa=1">Instagram</a>&nbsp;|&nbsp;<a href="https://github.com/cristian-souza">GitHub</a>&nbsp;|&nbsp;<a href="www.linkedin.com/in/cristian-mm-souza/">LinkedIn</a>&nbsp;|&nbsp;<a href="https://www.twitch.tv/cristianmms">Twitch</a></p>
 </p>
 <br/><br/>
 <p>
 
 ---
-⌨️ com ❤️ por [Michele Ambrosio](https://github.com/micheleambrosio) 😊
+ [Cristian Souza](https://github.com/cristian-souza) 😊
