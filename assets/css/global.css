@@ -91,15 +91,15 @@ section {
     z-index: 1;
 }
 
-.menu_logo {
+.menu-logo {
     max-width: 160px;
 }
 
-.menu_logo-image {
+.menu-logo-image {
     width: 100%;
 }
 
-.menu_item {
+.menu-item {
     margin-right: 24px;
     font-weight: 700;
     font-size: 0.75rem;
@@ -109,12 +109,12 @@ section {
     letter-spacing: 2px;
 }
 
-.menu_item-button {
+.menu-item-button {
     padding: 8px 26px;
     transition: background 1s, color 1s;
 }
 
-.menu_item-button:hover {
+.menu-item-button:hover {
     background-color: var(--btn-link-bg-color);
     color: var(--btn-link-color);
 }
@@ -126,7 +126,7 @@ section {
     text-align: center;
 }
 
-.footer_link {
+.footer-link {
     font-family: "Raleway", sans-serif;
     font-weight: bold;
     color: var(--link-color);
@@ -138,17 +138,17 @@ section {
     font-size: 0.875rem;
 }
 
-.footer_link:hover {
+.footer-link:hover {
     color: var(--text-color);
 }
 
-.footer_legal {
+.footer-legal {
     font-size: 0.75rem;
     margin: 16px 0;
     color: var(--link-color);
 }
 
-.footer_social {
+.footer-social {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -167,11 +167,11 @@ section {
         gap: 24px;
     }
 
-    .menu__logo {
+    .menu-logo {
         max-width: 100px;
     }
 
-    .menu__item--button {
+    .menu-item-button {
         margin: 0;
     }
 
@@ -179,7 +179,7 @@ section {
         margin-top: 128px !important;
     }
 
-    .footer__link {
+    .footer-link {
         display: block;
         margin-bottom: 16px;
     }
